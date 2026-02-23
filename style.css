@@ -1,10 +1,21 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color:rgb(60, 61, 60);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   
+}
+
+
+
+
 #escudo{
     width: 100px;
     height: 95px;
 }
 
 #navbar{
-    background-color: rgb(2, 136, 13);
+  background-color: rgb(60, 61, 60);
 color: white;
 
 display: flex;
@@ -13,4 +24,24 @@ align-items: center;
 
 padding: 20px;
 font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#noticias{
+    display: flex;
+text-align: center;
+justify-content: space-around;
+padding: 40px;
+background-color: rgb(17, 134, 17);
+
+color: aliceblue;
+}
+.noticia{
+background-color: black;
+color: white;
+border: 4px solid black;
+}
+
+.img_noticia{
+    width: 400px;
+
 }
